@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Engineer | Premium Development Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #030303; color: #ededed; cursor: none; overflow-x: hidden; }
+        .cursor-dot { width: 8px; height: 8px; background: #6366f1; border-radius: 50%; position: fixed; pointer-events: none; z-index: 9999; transition: transform 0.1s ease; }
+        .cursor-ring { width: 40px; height: 40px; border: 1px solid rgba(99, 102, 241, 0.5); border-radius: 50%; position: fixed; pointer-events: none; z-index: 9998; transition: transform 0.1s ease; }
+        .gradient-text { background: linear-gradient(135deg, #fff, #a1a1aa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .magnetic { transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1); }
+    </style>
+</head>
+<body class="bg-[#030303]">
+
+    <div class="cursor-dot hidden md:block"></div>
+    <div class="cursor-ring hidden md:block"></div>
+
+    <nav class="fixed w-full z-50 px-8 py-6 flex justify-between items-center bg-transparent backdrop-blur-md">
+        <div class="text-2xl font-bold tracking-tighter text-white">WEB ENGINEER</div>
+        <a href="https://wa.me/919428555007" class="magnetic px-6 py-2 rounded-full border border-zinc-800 text-sm hover:bg-white hover:text-black transition">Let's Talk</a>
+    </nav>
+
+    <section id="hero" class="relative min-h-screen flex flex-col justify-center items-center text-center px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <video 
+                class="w-full h-full object-cover opacity-60" 
+                autoplay 
+                loop 
+                muted 
+                playsinline 
+                poster="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop"
+            >
+                <!-- Placeholder for user's local video file -->
+                <source src="/assets/videos/hero.mp4" type="video/mp4">
+            </video>
+            <!-- Dark gradient overlay for readability -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/60 to-[#030303]"></div>
+        </div>
+
+        <div class="relative z-10">
+            <h1 class="text-7xl md:text-9xl font-bold mb-8 tracking-tighter reveal">Engineered for<br><span class="gradient-text">Impact.</span></h1>
+            <p class="text-zinc-500 max-w-lg text-lg mx-auto reveal">Crafting digital infrastructure for ambitious brands. High performance, zero compromise.</p>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-12 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="text-5xl font-bold mb-8">Precision-Driven <br>Development.</h2>
+                <p class="text-zinc-400 text-xl leading-relaxed">I am not just a developer; I am an engineer. I build systems that scale, designs that captivate, and experiences that turn visitors into long-term clients.</p>
+            </div>
+            <div class="h-96 rounded-3xl reveal flex items-center justify-center border border-zinc-800 overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?q=80&w=2070&auto=format&fit=crop" alt="Premium Web Engineering" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="py-32 px-6 max-w-7xl mx-auto">
+        <h2 class="text-6xl font-bold mb-20 text-center reveal">Investment Packages</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Referencing WhatsApp Image 2026-06-28 at 10.06.37 AM.jpeg -->
+            <div class="bg-zinc-900/50 p-12 rounded-3xl reveal border border-zinc-800">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">01/06</div>
+                <h3 class="text-4xl font-bold mb-2">Starter</h3>
+                <p class="text-zinc-400 mb-6 italic">Your digital front door. Simple, fast, professional.</p>
+                <div class="text-5xl font-bold my-8">Rs. 15,000</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Up to 5 static pages</li>
+                    <li>✓ Mobile responsive design</li>
+                    <li>✓ Contact form + Google Maps</li>
+                    <li>✓ Basic SEO setup</li>
+                    <li>✓ WhatsApp chat button</li>
+                    <li>✓ 1 month free support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-white text-black rounded-full font-bold">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+
+            <div class="bg-zinc-900/50 p-12 rounded-3xl reveal border border-zinc-800">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">02/06</div>
+                <h3 class="text-4xl font-bold mb-2">Business</h3>
+                <p class="text-zinc-400 mb-6 italic">A complete online presence that wins customers.</p>
+                <div class="text-5xl font-bold my-8">Rs. 35,000</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Up to 10 pages, custom design</li>
+                    <li>✓ CMS - update content yourself</li>
+                    <li>✓ Lead capture forms + CRM link</li>
+                    <li>✓ Google Analytics + Search Console</li>
+                    <li>✓ Social media integrations</li>
+                    <li>✓ Speed optimised + SSL</li>
+                    <li>✓ 3 months free support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-white text-black rounded-full font-bold">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+
+            <div class="bg-zinc-900/50 p-12 rounded-3xl reveal border border-zinc-800">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">03/06</div>
+                <h3 class="text-4xl font-bold mb-2">Professional</h3>
+                <p class="text-zinc-400 mb-6 italic">Advanced features for growing businesses.</p>
+                <div class="text-5xl font-bold my-8">Rs. 65,000</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Unlimited pages, premium UI/UX</li>
+                    <li>✓ Blog / News section</li>
+                    <li>✓ Appointment / Booking system</li>
+                    <li>✓ Multi-language support</li>
+                    <li>✓ Advanced SEO + sitemap</li>
+                    <li>✓ Live chat integration</li>
+                    <li>✓ 6 months free support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-white text-black rounded-full font-bold">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+
+            <!-- Referencing WhatsApp Image 2026-06-28 at 10.06.37 AM (1).jpeg -->
+            <div class="bg-indigo-950/30 p-12 rounded-3xl reveal border border-indigo-900">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">04/06</div>
+                <h3 class="text-4xl font-bold mb-2">E-Commerce</h3>
+                <p class="text-indigo-300 mb-6 italic">Sell online 24/7. Built to convert browsers into buyers.</p>
+                <div class="text-5xl font-bold my-8 text-white">Rs. 85,000</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Full online store (up to 500 products)</li>
+                    <li>✓ Razorpay / Paytm / UPI payment</li>
+                    <li>✓ Inventory & order management</li>
+                    <li>✓ Coupon codes & offers</li>
+                    <li>✓ Customer login & wishlist</li>
+                    <li>✓ WhatsApp order notification</li>
+                    <li>✓ 6 months free support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-indigo-600 text-white rounded-full font-bold hover:bg-indigo-500">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+
+            <div class="bg-zinc-900/50 p-12 rounded-3xl reveal border border-zinc-800">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">05/06</div>
+                <h3 class="text-4xl font-bold mb-2">Corporate</h3>
+                <p class="text-zinc-400 mb-6 italic">Your brand's digital headquarters. Built for credibility.</p>
+                <div class="text-5xl font-bold my-8">Rs. 1,20,000</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Full custom-coded website</li>
+                    <li>✓ Admin dashboard & portal</li>
+                    <li>✓ Career / Job portal section</li>
+                    <li>✓ Investor / media gallery</li>
+                    <li>✓ 3rd party ERP / CRM integration</li>
+                    <li>✓ Multi-department sub-pages</li>
+                    <li>✓ 12 months free support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-white text-black rounded-full font-bold">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+
+            <div class="bg-zinc-900/50 p-12 rounded-3xl reveal border border-zinc-800">
+                <div class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4">06/06</div>
+                <h3 class="text-4xl font-bold mb-2">Enterprise</h3>
+                <p class="text-zinc-400 mb-6 italic">Full-stack web platform. Custom architecture, zero compromises.</p>
+                <div class="text-5xl font-bold my-8">Rs. 1,50,000+</div>
+                <ul class="text-zinc-300 space-y-4 mb-8">
+                    <li>✓ Fully custom web application</li>
+                    <li>✓ User login, roles & dashboards</li>
+                    <li>✓ API development & integration</li>
+                    <li>✓ Scalable cloud hosting setup</li>
+                    <li>✓ Payment gateway + subscription</li>
+                    <li>✓ Dedicated project manager</li>
+                    <li>✓ 12 months priority support</li>
+                </ul>
+                <a href="https://wa.me/919428555007" class="block text-center py-4 bg-white text-black rounded-full font-bold">Inquire (WhatsApp: 9428555007)</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        const dot = document.querySelector('.cursor-dot');
+        const ring = document.querySelector('.cursor-ring');
+        let mouseX = 0, mouseY = 0, dotX = 0, dotY = 0, ringX = 0, ringY = 0;
+        
+        window.addEventListener('mousemove', e => { mouseX = e.clientX; mouseY = e.clientY; });
+
+        function animate() {
+            dotX += (mouseX - dotX) * 0.5; dotY += (mouseY - dotY) * 0.5;
+            ringX += (mouseX - ringX) * 0.15; ringY += (mouseY - ringY) * 0.15;
+            dot.style.transform = `translate(${dotX - 4}px, ${dotY - 4}px)`;
+            ring.style.transform = `translate(${ringX - 20}px, ${ringY - 20}px)`;
+            requestAnimationFrame(animate);
+        }
+        animate();
+    </script>
+</body>
+</html>
